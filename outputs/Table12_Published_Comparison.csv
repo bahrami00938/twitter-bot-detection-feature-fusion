@@ -1,0 +1,11 @@
+Dataset,Data subset,Evaluation,Accuracy (%),Study / model
+Cresci-2017,"Four collections (8,386 accounts)",Hold-out,99.57,This study: Random Forest (1 tweet)
+Cresci-2017,"Four collections (8,386 accounts)",Hold-out,99.57,This study: AdaBoost / LightGBM (50 tweets)
+Cresci-2017,"Four collections (8,386 accounts)",Hold-out,99.65,This study: LightGBM / Random Forest (100 tweets)
+Cresci-2017,"Four collections (8,386 accounts)",10-fold CV,99.39 ± 0.16,This study: Random Forest (50 tweets)
+Cresci-2017,"Four collections (8,386 accounts)",10-fold CV,98.72 ± 0.46,"Re-run of the protocol of [8] on our data (top-8 features, Random Forest)"
+Cresci-2017,Different Cresci-2017 subset,10-fold CV,99.43 ± 0.11,Lopez-Joya et al. (2026) [8]: Random Forest
+Cresci-2017,Different Cresci-2017 subset,10-fold CV,99.47 ± 0.13,Lopez-Joya et al. (2026) [8]: tuned Random Forest
+Cresci-2015,"E13, TFP, FSF, INT, TWT (5,301 accounts)",10-fold CV,99.64 ± 0.19,This study: LightGBM (20 tweets)
+Cresci-2015,"E13, TFP, FSF, INT, TWT (5,301 accounts)",10-fold CV,99.60 ± 0.29,This study: XGBoost (100 tweets)
+Cresci-2015,"E13, TFP, FSF, INT, TWT (5,301 accounts)",10-fold CV,99.57 ± 0.29,Lopez-Joya et al. (2026) [8]: Random Forest

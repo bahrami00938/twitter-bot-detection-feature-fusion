@@ -1,0 +1,10 @@
+ID,Field,In_Main_6
+F1,lang,True
+F2,source,True
+F3,profile_text_color,True
+F4,profile_sidebar_border_color,True
+F5,profile_background_image_url,True
+F6,profile_image_url_https,True
+F7,profile_link_color,False
+F8,profile_background_color,False
+F9,profile_sidebar_fill_color,False

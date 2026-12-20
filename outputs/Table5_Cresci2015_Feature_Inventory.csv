@@ -1,0 +1,7 @@
+Feature_Family,Count,Variables
+Numerical - profile,4,"statuses_count, followers_count, favourites_count, friends_to_followers_ratio"
+Numerical - tweet activity,6,"num_mentions, num_hashtags, num_urls, num_words, num_retweets, num_replies"
+Numerical - retweet timing,4,"max_time_between_retweets, min_time_between_retweets, mean_time_between_retweets, std_dev_time_between_retweets"
+Numerical - reply timing,4,"max_time_between_replies, min_time_between_replies, mean_time_between_replies, std_time_between_replies"
+Categorical - profile,5,"lang, profile_text_color, profile_sidebar_border_color, profile_background_image_url, profile_image_url_https"
+Text representation,"up to 5,000","TF-IDF on concatenated tweets (1, 5, 20, 50, 100 tweets)"
